@@ -4,6 +4,10 @@ A Windows endpoint security portfolio project combining a .NET agent, an ASP.NET
 
 **C# · .NET 10 · React · TypeScript · SQL Server · Entity Framework Core · Ollama integration**
 
+[View the project presentation (PDF)](docs/Aegis-Node-AI.pdf)
+
+The slides show how Aegis-Node-AI combines Windows security data with local AI analysis using Qwen2.5 and Ollama.
+
 ## Project areas
 
 | Component | Purpose |
